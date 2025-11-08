@@ -1,0 +1,79 @@
+ABOUT PROJECT (LINK TO PROJECT): https://unrivaled-chebakia-3dfffb.netlify.app/homepage
+
+The Evergreen project composes of 3 sections of the entire project 
+that is implemented in the creation of the projects:
+
+The client site - what the client sees when they log into their site
+The admin dashboard - details of the logged in users as well as their orders and services
+The Service Providor - The people advertising their services to the clients who want it done proffesionally   
+
+This site ensures that all parties of the project are satidsfied 
+with what it is that they are provided with in terms of service delivery 
+and the regard of satisfying both customer and provider
+
+This site is a host for all three areas of business
+ B2B
+ B2C
+ C2C
+
+ it covers up as well the aspects of giving serviceas well as receiving 
+ it. The puropse of the Evergreen project is to benefit
+ from it by having nature as part of your surrounding, whether
+ you are an experienced gardener / farmer looking to explore
+ other options of plantation, to a person showing interest 
+ in gardening wanting to learn how. 
+ Or even having someone have them set it up for them. 
+
+ The project enables users multiple options at a time eusuring that
+ they have a better chance at choosing what they want and need for
+ a perfect garden experience. 
+ 
+ The project also provides a platform for users to be able to 
+ state their views about the company that they have around
+ showing transparency between both parties. 
+ 
+ ////////////////////////////////////////////////
+
+ MORE ARTICLES: 
+
+ 
+<div className={styles.pageWrapper}>
+
+<div className={styles.imgbox2}></div>
+<div className={styles.imgbox2}></div>
+<div className={styles.imgbox2}></div>
+<div className={styles.imgbox2}></div>
+
+</div>
+
+<div className={styles.pageWrapper}>
+
+<div className={styles.imgbox2}></div>
+<div className={styles.imgbox2}></div>
+<div className={styles.imgbox2}></div>
+<div className={styles.imgbox2}></div>
+
+</div>
+
+{/*BOTTOM TEXT*/}{/*BOTTOM TEXT*/}{/*BOTTOM TEXT*/}{/*BOTTOM TEXT*/}{/*BOTTOM TEXT*/} 
+ <div className={styles.fourthSection}>
+  <div className={styles.logoheader}>Evergreen <FontAwesomeIcon icon={faSeedling} color="#25D366"  className={styles.FontAwesomeIcon} /></div>
+ </div>
+
+<div className={styles.fourthSection}>
+ <p className={styles.text}>privacy</p><p className={styles.text}>information</p><p className={styles.text}>community</p>
+            
+ </div>
+
+          <div className={styles.fourthSection}>
+
+  <FontAwesomeIcon icon={faWhatsapp} color="#25D366"  className={styles.FontAwesomeIcon} />
+           <FontAwesomeIcon icon={faInstagram} color="#E1306C"  className={styles.FontAwesomeIcon} />
+       <FontAwesomeIcon icon={faTwitter} color="#1DA1F2"  className={styles.FontAwesomeIcon} />
+            </div>
+<br />
+          <div className={styles.fourthSection}> 
+            </div>
+{/*BOTTOM TEXT*/}{/*BOTTOM TEXT*/}{/*BOTTOM TEXT*/}{/*BOTTOM TEXT*/}{/*BOTTOM TEXT*/}
+
+  
